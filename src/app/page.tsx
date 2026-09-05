@@ -1,24 +1,23 @@
-import FinalCTASection from "@/section/finalcta";
-import FooterSection from "@/section/footer";
-import HeroSection from "@/section/herosection";
-import HomeValuationSection from "@/section/homevaluation";
-import PropertiesCarousel from "@/section/properties";
-import ReviewsGlassSection from "@/section/reveiw";
-import TeamSection from "@/section/whoarewe";
-import WhyUsSection from "@/section/whychoseus";
-import Image from "next/image";
+import FinalCTASection from "@/pages/landing/section/finalcta";
+import FooterSection from "@/pages/footer";
+import HeroSection from "@/pages/landing/section/herosection";
+import HomeValuationSection from "@/pages/landing/section/homevaluation";
+import PropertiesCarousel from "@/pages/landing/section/properties";
+import ReviewsGlassSection from "@/pages/landing/section/reveiw";
+import TeamSection from "@/pages/landing/section/whoarewe";
+import WhyUsSection from "@/pages/landing/section/whychoseus";
 
-export default function Home() {
+export default function LandingPage() {
   return (
     <>
-    <HeroSection/>
-    <TeamSection/>
-    <PropertiesCarousel/>
-    <WhyUsSection/>
-    <HomeValuationSection/>
-    <ReviewsGlassSection/>
-    <FinalCTASection/>
-    <FooterSection/>
+      <HeroSection />
+      <TeamSection />
+      <PropertiesCarousel />
+      <WhyUsSection />
+      <HomeValuationSection />
+      <ReviewsGlassSection />
+      <FinalCTASection />
+      <FooterSection />
     </>
   );
 }

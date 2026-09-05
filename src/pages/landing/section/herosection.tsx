@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import {
   ArrowUpRight,
@@ -26,12 +27,12 @@ const STATS_DATA = [
 ];
 
 const NAV_LINKS = [
-  { name: "Home", href: "#", active: true },
-  { name: "About", href: "#about" },
-  { name: "Services", href: "#services" },
-  { name: "Properties", href: "#properties" },
-  { name: "Insights", href: "#insights" },
-  { name: "Contact", href: "#contact" },
+  { name: "Home", href: "/", active: true },
+  { name: "About", href: "/aboutus", active: false },
+  { name: "Services", href: "/services", active: false },
+  { name: "Properties", href: "/#properties", active: false },
+  { name: "Insights", href: "/#insights", active: false },
+  { name: "Contact", href: "/#contact", active: false },
 ];
 
 // ---------------------------------------------------------------------------
@@ -88,7 +89,7 @@ export default function HeroSection() {
         >
           <div className="max-w-[90%] mx-auto px-5 sm:px-6 md:px-12 flex items-center justify-between">
             {/* Brand Logo */}
-            <a href="#" className="group flex items-center gap-3 shrink-0">
+            <Link href="/" className="group flex items-center gap-3 shrink-0">
               <div className="w-10 h-10 rounded-full border border-accent-champagne/40 flex items-center justify-center text-accent-champagne font-serif text-lg font-bold tracking-wider group-hover:border-accent-champagne group-hover:bg-accent-champagne/10 transition-all duration-300">
                 CR
               </div>
@@ -100,12 +101,12 @@ export default function HeroSection() {
                   Winnipeg REALTOR®
                 </span>
               </div>
-            </a>
+            </Link>
 
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center gap-8">
               {NAV_LINKS.map((link) => (
-                <a
+                <Link
                   key={link.name}
                   href={link.href}
                   className={`text-xs uppercase tracking-[0.2em] font-sans transition-colors relative py-1 ${
@@ -122,18 +123,18 @@ export default function HeroSection() {
                       transition={{ type: "spring", stiffness: 380, damping: 30 }}
                     />
                   )}
-                </a>
+                </Link>
               ))}
             </nav>
 
             {/* Action Callouts */}
             <div className="flex items-center gap-3">
-              <a
-                href="#contact"
+              <Link
+                href="/#contact"
                 className="hidden sm:inline-flex px-5 md:px-6 py-2.5 border border-accent-champagne/60 text-accent-champagne hover:bg-accent-champagne hover:text-brand-dark text-xs uppercase tracking-[0.18em] font-sans font-medium transition-all duration-300 rounded-full"
               >
                 Get In Touch
-              </a>
+              </Link>
               <button
                 aria-label="More Options"
                 className="hidden lg:inline-flex p-2.5 border border-white/10 text-bg-ivory hover:text-accent-champagne hover:border-accent-champagne/40 transition-colors rounded-full"
@@ -169,7 +170,7 @@ export default function HeroSection() {
                 className="flex flex-col items-center justify-center h-full gap-8 px-6"
               >
                 {NAV_LINKS.map((link) => (
-                  <a
+                  <Link
                     key={link.name}
                     href={link.href}
                     onClick={() => setMobileOpen(false)}
@@ -180,15 +181,15 @@ export default function HeroSection() {
                     }`}
                   >
                     {link.name}
-                  </a>
+                  </Link>
                 ))}
-                <a
-                  href="#contact"
+                <Link
+                  href="/#contact"
                   onClick={() => setMobileOpen(false)}
                   className="mt-4 px-8 py-3 border border-accent-champagne/60 text-accent-champagne text-xs uppercase tracking-[0.18em] font-sans font-medium rounded-full"
                 >
                   Get In Touch
-                </a>
+                </Link>
               </motion.nav>
             </motion.div>
           )}
@@ -225,7 +226,7 @@ export default function HeroSection() {
         {/* ---------------- HERO CONTENT ---------------- */}
         <div className="relative z-20 max-w-[90%] mx-auto px-5 sm:px-6 md:px-12 pt-32 sm:pt-36 md:pt-44 pb-40 sm:pb-44 md:pb-52 flex flex-col justify-center min-h-[100svh]">
           <div className="max-w-2xl flex gap-5 sm:gap-6">
-            {/* Vertical rail — a quiet architectural marker, not a countdown */}
+            {/* Vertical rail */}
             <motion.div
               initial={{ opacity: 0, scaleY: 0 }}
               animate={{ opacity: 1, scaleY: 1 }}
@@ -247,7 +248,7 @@ export default function HeroSection() {
                 transition={{ duration: 0.8, delay: 0.2 }}
                 className="flex items-center gap-4 mb-5 sm:mb-6"
               >
-                <div className="w-8 h-[1px] bg-accent-champagne" />
+                <div className="w-8 h-[1px]" />
                 <span className="text-accent-champagne text-[11px] sm:text-xs uppercase tracking-[0.25em] font-sans font-semibold">
                   Charity Reimer · Winnipeg REALTOR®
                 </span>
@@ -274,7 +275,7 @@ export default function HeroSection() {
                 transition={{ duration: 0.8, delay: 0.6 }}
                 className="text-[15px] sm:text-lg text-bg-ivory/80 font-sans font-light leading-relaxed mb-9 sm:mb-10 max-w-xl"
               >
-                Helping families make thoughtful real estate decisions across Winnipeg and
+                Helping clients make thoughtful real estate decisions across Winnipeg and
                 surrounding rural areas with personalized service, honest guidance, and care.
               </motion.p>
 
@@ -284,8 +285,8 @@ export default function HeroSection() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.8 }}
               >
-                <a
-                  href="#properties"
+                <Link
+                  href="/aboutus"
                   className="inline-flex items-center gap-3 bg-accent-champagne text-brand-dark px-7 sm:px-8 py-3.5 sm:py-4 font-sans text-xs uppercase tracking-[0.2em] font-bold hover:bg-accent-champagne-hover hover:text-bg-ivory transition-all duration-300 shadow-xl hover:translate-x-1 group rounded-full"
                 >
                   Start a Conversation
@@ -293,7 +294,7 @@ export default function HeroSection() {
                     size={16}
                     className="group-hover:rotate-45 transition-transform duration-300"
                   />
-                </a>
+                </Link>
               </motion.div>
             </div>
           </div>
@@ -301,8 +302,6 @@ export default function HeroSection() {
       </div>
 
       {/* ---------------- FLOATING STATS BAR ---------------- */}
-      {/* Lives outside the overflow-hidden hero so it can straddle the seam
-          between the hero image and the section below, matching the brief. */}
       <div className="relative z-30 px-5 sm:px-6 md:px-12 -mt-24 sm:-mt-20 md:-mt-16 bg-brand-dark">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
@@ -320,7 +319,7 @@ export default function HeroSection() {
                     key={stat.label}
                     className={`flex items-center gap-3 sm:gap-4 ${
                       idx !== 0 ? "pt-5 md:pt-0 md:pl-6" : ""
-                    } ${idx % 2 !== 0 ? "" : ""}`}
+                    }`}
                   >
                     <div className="flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-full border border-accent-champagne/30 text-accent-champagne">
                       <Icon size={20} strokeWidth={1.75} />

@@ -24,7 +24,7 @@ interface Agent {
 const AGENT: Agent = {
   name: "Charity Reimer",
   role: "Winnipeg REALTOR® | Winnipeg & rural Manitoba",
-  bio: "With a South Eastern Manitoba background, Charity Reimer is committed to serving clients across Manitoba with personalized service and honest guidance. She believes real estate is built on relationships, and is dedicated to doing the work that earns referrals from the families she serves. As a soccer mom, she understands the everyday rhythms, priorities, and decisions that make a house feel like home.",
+  bio: "With a South Eastern Manitoba background, Charity Reimer is committed to serving clients across Manitoba with personalized service and honest guidance. She believes real estate is built on relationships and works to earn the trust and referrals of every client she serves. From first-time buyers to rural properties, investors, and sellers, she brings a thoughtful, personal approach to every real estate journey.",
   image: "/user1.1.png",
   specialties: ["Residential", "Rural Properties", "Agricultural", "Vacant Land", "Hobby Farms", "Acreages", "Waterfront", "Condominiums", "First-Time Buyers"],
   recentClosings: [
