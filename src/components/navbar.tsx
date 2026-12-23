@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { name: "About", href: "/aboutus" },
   { name: "Services", href: "/services" },
   { name: "Properties", href: "/properties" },
-  { name: "Insights", href: "/#insights" },
+  { name: "Insights", href: "/insights" },
   { name: "Contact", href: "/#contact" },
 ];
 

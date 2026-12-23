@@ -354,7 +354,7 @@ export default function Hero() {
           </motion.div>
 
           <motion.a
-            href="#about"
+            href="/aboutus"
             aria-label="Scroll to next section"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}

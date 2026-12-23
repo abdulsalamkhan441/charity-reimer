@@ -57,7 +57,7 @@ export default function FooterSection() {
                 </Link>
               </li>
               <li>
-                <Link href="#neighborhoods" className="hover:text-accent-champagne transition-colors">
+                <Link href="/properties#properties" className="hover:text-accent-champagne transition-colors">
                   Neighborhood Guides
                 </Link>
               </li>
@@ -86,16 +86,16 @@ export default function FooterSection() {
                 </Link>
               </li>
               <li>
-                <Link href="#sellers" className="hover:text-accent-champagne transition-colors">
+                <Link href="/services#sellers" className="hover:text-accent-champagne transition-colors">
                   Seller Strategy
                 </Link>
               </li>
-              <li>
+              <li id="privacy">
                 <Link href="#testimonials" className="hover:text-accent-champagne transition-colors">
                   Client Testimonials
                 </Link>
               </li>
-              <li>
+              <li id="terms">
                 <Link href="#contact" className="hover:text-accent-champagne transition-colors">
                   Get in Touch
                 </Link>
@@ -109,7 +109,7 @@ export default function FooterSection() {
               Legal
             </h4>
             <ul className="space-y-2.5 text-xs text-white/70">
-              <li>
+              <li id="disclaimer">
                 <Link href="#privacy" className="hover:text-accent-champagne transition-colors">
                   Privacy Policy
                 </Link>
@@ -146,13 +146,13 @@ export default function FooterSection() {
               </div>
               <div className="flex items-center gap-2">
                 <Phone size={13} className="text-accent-champagne shrink-0" />
-                <a href="tel:2049897900" className="hover:underline">
-                  Get in touch
+                <a href="tel:+12049855000" className="hover:underline">
+                  204.985.5000
                 </a>
               </div>
               <div className="flex items-center gap-2">
                 <Phone size={13} className="text-accent-champagne shrink-0" />
-                <a href="tel:2042985705" className="hover:underline">
+                <a href="tel:+12049855000" className="hover:underline">
                   Request a home valuation
                 </a>
               </div>
@@ -168,7 +168,7 @@ export default function FooterSection() {
       </div>
 
       {/* BOTTOM COPYRIGHT & BRAND BAR */}
-      <div className="w-full border-t border-white/10 bg-black/40 py-6 px-6 sm:px-8 lg:px-12">
+      <div id="sitemap" className="w-full border-t border-white/10 bg-black/40 py-6 px-6 sm:px-8 lg:px-12">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/50">
           <div className="flex items-center gap-2">
             <span className="font-serif font-bold text-white text-base tracking-wider">

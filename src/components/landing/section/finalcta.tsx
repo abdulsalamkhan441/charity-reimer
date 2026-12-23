@@ -19,7 +19,7 @@ const STAT_BARS = [
 
 export default function FinalCTASection() {
   return (
-    <section className="relative w-full bg-brand-dark text-bg-ivory py-20 md:py-28 px-6 md:px-12 overflow-hidden">
+    <section id="contact" className="relative w-full bg-brand-dark text-bg-ivory py-20 md:py-28 px-6 md:px-12 overflow-hidden">
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Main Floating Banner Container */}
         <div className="w-full bg-gradient-to-br from-[#161b20] via-[#121619] to-[#0d1012] border border-white/15 rounded-[2.5rem] p-8 sm:p-12 lg:p-16 shadow-[0_0_90px_-30px_rgba(182,154,98,0.35)] overflow-hidden relative">
@@ -96,7 +96,7 @@ export default function FinalCTASection() {
                 </a>
 
                 <a
-                  href="tel:2049897900"
+                  href="tel:+12049855000"
                   className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-bg-ivory font-sans text-xs font-bold uppercase tracking-widest hover:bg-white/20 hover:-translate-y-0.5 transition-all duration-300"
                 >
                   <Calendar size={14} className="text-accent-champagne" />

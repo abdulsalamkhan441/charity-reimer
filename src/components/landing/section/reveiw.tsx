@@ -200,7 +200,7 @@ export default function ReviewsGlassSection() {
   });
 
   return (
-    <section className="relative w-full bg-brand-dark py-6 md:py-10 px-4 sm:px-6 lg:px-12 overflow-hidden text-bg-ivory border-white/10">
+    <section id="testimonials" className="relative w-full bg-brand-dark py-6 md:py-10 px-4 sm:px-6 lg:px-12 overflow-hidden text-bg-ivory border-white/10">
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">

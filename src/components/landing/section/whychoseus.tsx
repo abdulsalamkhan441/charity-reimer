@@ -53,7 +53,7 @@ const FEATURES: Feature[] = [
 
 export default function WhyUsSection() {
   return (
-    <section className="relative w-full bg-brand-dark text-bg-ivory py-14 md:py-20 px-6 md:px-12 overflow-hidden border-white/10">
+    <section id="buyers" className="relative w-full bg-brand-dark text-bg-ivory py-14 md:py-20 px-6 md:px-12 overflow-hidden border-white/10">
       <div className="max-w-7xl mx-auto">
         {/* Main 2-Column Architectural Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
@@ -107,7 +107,7 @@ export default function WhyUsSection() {
               className="flex flex-wrap items-center gap-6"
             >
               <a
-                href="tel:2049897900"
+                href="tel:+12049855000"
                 className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-sans font-bold text-accent-champagne hover:text-accent-champagne-hover transition-colors group"
               >
                 <Phone

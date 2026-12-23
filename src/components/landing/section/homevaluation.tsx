@@ -143,7 +143,7 @@ export default function HomeValuationSection() {
     }`;
 
   return (
-    <section className="relative w-full bg-brand-dark text-bg-ivory py-6 md:py-10 px-6 md:px-12 overflow-hidden">
+    <section id="valuation" className="relative w-full bg-brand-dark text-bg-ivory py-6 md:py-10 px-6 md:px-12 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <div className="w-full bg-[#121619] border border-white/10 rounded-3xl p-8 sm:p-12 lg:p-16 shadow-2xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
@@ -197,13 +197,13 @@ export default function HomeValuationSection() {
                 className="flex flex-col gap-4 pt-6 border-t border-white/10"
               >
                 <a
-                  href="tel:•	204.989.5000"
+                  href="tel:+12049855000"
                   className="inline-flex items-center gap-3 text-sm font-sans font-medium text-bg-ivory hover:text-accent-champagne transition-colors group w-fit"
                 >
                   <span className="w-9 h-9 rounded-full bg-white text-brand-dark flex items-center justify-center shrink-0 group-hover:bg-accent-champagne transition-colors">
                     <Phone size={15} />
                   </span>
-                  <span>204.989.5000</span>
+                  <span>204.985.5000</span>
                 </a>
 
                 <a

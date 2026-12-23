@@ -136,6 +136,7 @@ export default function PropertiesCarousel() {
 
   return (
     <section
+      id="listings"
       className={`relative w-full py-20 px-4 sm:px-8 md:px-12 overflow-hidden selection:bg-accent-champagne selection:text-white transition-colors duration-500 ${
         dark ? "bg-brand-dark text-bg-ivory" : "bg-bg-ivory text-brand-dark"
       }`}

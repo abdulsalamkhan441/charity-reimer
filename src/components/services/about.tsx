@@ -8,7 +8,7 @@ import { Compass, ShieldCheck, HeartHandshake, MapPin, ArrowUpRight } from "luci
 
 export default function AboutSection() {
   return (
-    <section className="relative w-full bg-brand-dark py-20 sm:py-28 px-5 sm:px-8 lg:px-12 selection:bg-accent-champagne selection:text-brand-dark overflow-hidden">
+    <section id="sellers" className="relative w-full bg-brand-dark py-20 sm:py-28 px-5 sm:px-8 lg:px-12 selection:bg-accent-champagne selection:text-brand-dark overflow-hidden">
       <div className="max-w-7xl mx-auto space-y-16 sm:space-y-20">
         
         {/* Main Content Layout */}
