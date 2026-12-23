@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { DM_Serif_Display, Manrope } from "next-google-fonts"; // or next/font/google
 import { DM_Serif_Display as DMSerif, Manrope as FontManrope } from "next/font/google";
 import "./globals.css";
 

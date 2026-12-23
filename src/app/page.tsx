@@ -1,11 +1,11 @@
-import FinalCTASection from "@/pages/landing/section/finalcta";
-import FooterSection from "@/pages/footer";
-import HeroSection from "@/pages/landing/section/herosection";
-import HomeValuationSection from "@/pages/landing/section/homevaluation";
-import PropertiesCarousel from "@/pages/landing/section/properties";
-import ReviewsGlassSection from "@/pages/landing/section/reveiw";
-import TeamSection from "@/pages/landing/section/whoarewe";
-import WhyUsSection from "@/pages/landing/section/whychoseus";
+import FinalCTASection from "@/components/landing/section/finalcta";
+import FooterSection from "@/components/footer";
+import HeroSection from "@/components/landing/section/herosection";
+import HomeValuationSection from "@/components/landing/section/homevaluation";
+import PropertiesCarousel from "@/components/landing/section/properties";
+import ReviewsGlassSection from "@/components/landing/section/reveiw";
+import TeamSection from "@/components/landing/section/whoarewe";
+import WhyUsSection from "@/components/landing/section/whychoseus";
 
 export default function LandingPage() {
   return (

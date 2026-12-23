@@ -1,8 +1,8 @@
-import KeyHandoffCTA from "@/pages/about/finalcta";
-import AboutHeroInteractive from "@/pages/about/herosection";
-import SkillsAndImpact from "@/pages/about/stats";
-import FooterSection from "@/pages/footer";
-import Navbar from "@/pages/navbar";
+import KeyHandoffCTA from "@/components/about/finalcta";
+import AboutHeroInteractive from "@/components/about/herosection";
+import SkillsAndImpact from "@/components/about/stats";
+import FooterSection from "@/components/footer";
+import Navbar from "@/components/navbar";
 
 
 export default function AboutMe() {

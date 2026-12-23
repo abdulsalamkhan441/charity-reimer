@@ -1,8 +1,7 @@
-import FooterSection from "@/pages/footer";
-import FinalCtaSection from "@/pages/properties/finalcta";
-import Hero2 from "@/pages/properties/finalcta";
-import Hero from "@/pages/properties/hero";
-import PropertyShowcase from "@/pages/properties/propertyshowcase";
+import FooterSection from "@/components/footer";
+import FinalCtaSection from "@/components/properties/finalcta";
+import Hero from "@/components/properties/hero";
+import PropertyShowcase from "@/components/properties/propertyshowcase";
 
 export default function Properties() {
   return (

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import {
@@ -175,7 +175,8 @@ export default function ReviewsGlassSection() {
     setQuery("");
   };
 
-  const visibleCount = useMemo(() => {
+  let visibleCount = 0;
+  {
     let n = 0;
     if (!isDismissed("featured") && matches(data.featured.name, ...data.featured.tags)) n++;
     if (matches(data.quoteBanner.quote, data.quoteBanner.name)) n++;
@@ -185,8 +186,8 @@ export default function ReviewsGlassSection() {
     if (matches(data.split.title, data.split.quote)) n++;
     if (matches(data.search.title, data.search.body)) n++;
     if (matches(data.teal.name, data.teal.body)) n++;
-    return n;
-  }, [data, q, dismissed, page]);
+    visibleCount = n;
+  }
 
   const cardMotion = (delay: number, rotate: string) => ({
     initial: { opacity: 0, y: 20 },

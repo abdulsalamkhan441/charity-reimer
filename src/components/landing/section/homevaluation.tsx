@@ -61,7 +61,7 @@ function validate(data: FormData): FormErrors {
 // Stand-in for a real network call — swap this out for a fetch() to your
 // API route / CRM webhook. Kept async + throwable so the surrounding UI
 // (loading state, error state) already works once you wire it up.
-async function submitValuationRequest(data: FormData): Promise<void> {
+async function submitValuationRequest(): Promise<void> {
   await new Promise((resolve) => setTimeout(resolve, 900));
   if (!navigator.onLine) {
     throw new Error("You appear to be offline. Check your connection and try again.");
@@ -113,7 +113,7 @@ export default function HomeValuationSection() {
 
     setIsSubmitting(true);
     try {
-      await submitValuationRequest(formData);
+      await submitValuationRequest();
       setSubmitted(true);
     } catch (err) {
       setSubmitError(
