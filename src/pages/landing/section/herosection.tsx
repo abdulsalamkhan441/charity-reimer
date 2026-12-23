@@ -30,7 +30,7 @@ const NAV_LINKS = [
   { name: "Home", href: "/", active: true },
   { name: "About", href: "/aboutus", active: false },
   { name: "Services", href: "/services", active: false },
-  { name: "Properties", href: "/#properties", active: false },
+  { name: "Properties", href: "/properties", active: false },
   { name: "Insights", href: "/#insights", active: false },
   { name: "Contact", href: "/#contact", active: false },
 ];
